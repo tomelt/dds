@@ -3,7 +3,7 @@ export class DescuentoPorcentual {
     this.porcentaje = porcentaje;
   }
 
-  ahorro(producto) {
+  valorDescontado(producto) {
     return (producto.precioTotalBase() * this.porcentaje) / 100;
   }
 }

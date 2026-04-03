@@ -3,7 +3,7 @@ export class DescuentoFijo {
     this.valor = valor;
   }
 
-  ahorro(_producto) {
+  valorDescontadoahorro(_producto) {
     return this.valor;
   }
 }

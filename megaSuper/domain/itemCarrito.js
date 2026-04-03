@@ -5,13 +5,17 @@ export class ItemCarrito {
     this.descuentos = [];
   }
 
+  precioUnitario() {
+    return this.producto.precio;
+  }
+
   precioTotalBase() {
-    return producto.precio * this.cantidad;
+    return this.producto.precio * this.cantidad;
   }
 
   precioFinal() {
     let precioFinal = this.descuentos.reduce((precioAnterior, descuento) => {
-      return precioAnterior - descuento.ahorro(this);
+      return precioAnterior - descuento.valorDescontado(this);
     }, this.precioTotalBase());
 
     return Math.max(precioFinal, 0);
